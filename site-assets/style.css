@@ -282,3 +282,15 @@ html:lang(zh) .hero h1,html:lang(zh) .hero-title-clip{font-size:clamp(119px,17vw
 @media(max-width:760px){
   html:lang(zh) .hero h1,html:lang(zh) .hero-title-clip{font-size:24.5vw}
 }
+/* Published Tableau dashboard inside the third project sheet. */
+.project-dashboard{min-width:0}
+.tableau-dashboard{display:block;width:100%;height:var(--tableau-height,480px);border:1px solid var(--line);box-sizing:border-box;background:#fafaf9}
+
+.project-head-telecom .project-name{font-size:clamp(16px,2vw,28px)}
+.project-head-telecom{align-items:center}
+@media(max-width:760px){
+  .tableau-dashboard{height:380px}
+  .project-head-telecom{gap:12px}
+  .project-head-telecom .project-name{min-width:0;font-size:15px;line-height:1.25}
+  .project-head-telecom .project-time{font-size:11px}
+}
